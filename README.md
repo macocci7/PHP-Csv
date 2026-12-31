@@ -110,7 +110,3 @@ composer require macocci7/php-csv
 ## LICENSE
 
 [MIT](LICENSE)
-
-***
-
-Copyright 2023-2025 macocci7.
